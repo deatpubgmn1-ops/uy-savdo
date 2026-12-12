@@ -1,0 +1,6 @@
+{
+  "name": "ESTATEPRO",
+  "description": "O‘zbekistondagi hashamatli va zamonaviy ko‘chmas mulk bozori: kvartiralar, villalar, hovli uylar, ofislar va tijorat binolari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
